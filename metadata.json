@@ -1,0 +1,6 @@
+{
+  "name": "جعبه لایتنر آموزشی",
+  "description": "سامانه یادگیری لایتنر دانش‌آموزان و معلمان همراه با پشتیبانی کامل آفلاین و همگام‌سازی سرور",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
